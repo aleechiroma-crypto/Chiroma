@@ -1,0 +1,157 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>VELOCITY | Performance Cars</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="navbar">
+  <a href="#" class="logo">VELOCITY<span>.</span></a>
+  <button id="menuToggle">☰</button>
+  <nav id="nav">
+    <a href="#cars">Cars</a>
+    <a href="#engines">Engines</a>
+    <a href="#turbo">Turbochargers</a>
+    <a href="#mods">Modifications</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <div class="hero-content">
+    <p class="tagline">THE WORLD OF PERFORMANCE</p>
+    <h1>BUILT FOR<br><span>THE DRIVE.</span></h1>
+    <p>Discover the world's greatest sports cars, engines, turbochargers and performance upgrades.</p>
+    <a href="#cars" class="btn">EXPLORE CARS ↗</a>
+  </div>
+</section>
+
+<section class="section" id="cars">
+  <p class="tagline">01 / CAR COLLECTION</p>
+  <h2>PERFORMANCE CARS</h2>
+  <p class="description">Explore legendary sports cars from around the world.</p>
+
+  <div class="filters">
+    <input id="searchInput" placeholder="Search cars...">
+    <select id="makeFilter">
+      <option value="all">All manufacturers</option>
+    </select>
+    <select id="typeFilter">
+      <option value="all">All categories</option>
+      <option value="Coupe">Coupe</option>
+      <option value="Supercar">Supercar</option>
+      <option value="Hypercar">Hypercar</option>
+      <option value="Sport sedan">Sport sedan</option>
+      <option value="Roadster">Roadster</option>
+    </select>
+  </div>
+
+  <div class="car-grid" id="carGrid"></div>
+</section>
+
+<section class="dark section" id="engines">
+  <p class="tagline">02 / ENGINE TECHNOLOGY</p>
+  <h2>KNOW YOUR ENGINE</h2>
+
+  <div class="engine-grid">
+    <article class="engine-card">
+      <h3>V6 ENGINE</h3>
+      <p>Six cylinders arranged in two banks. Common in modern sports cars.</p>
+    </article>
+    <article class="engine-card">
+      <h3>V8 ENGINE</h3>
+      <p>Eight cylinders delivering strong torque and a distinctive exhaust sound.</p>
+    </article>
+    <article class="engine-card">
+      <h3>V10 ENGINE</h3>
+      <p>A ten-cylinder configuration found in legendary performance cars.</p>
+    </article>
+    <article class="engine-card">
+      <h3>V12 ENGINE</h3>
+      <p>Twelve cylinders designed for smooth, powerful performance.</p>
+    </article>
+    <article class="engine-card">
+      <h3>INLINE 6</h3>
+      <p>A naturally smooth six-cylinder engine layout.</p>
+    </article>
+    <article class="engine-card">
+      <h3>BOXER ENGINE</h3>
+      <p>Horizontally opposed cylinders used in Subaru and Porsche models.</p>
+    </article>
+  </div>
+</section>
+
+<section class="section turbo-section" id="turbo">
+  <p class="tagline">03 / FORCED INDUCTION</p>
+  <h2>TURBOCHARGERS</h2>
+  <p>A turbocharger uses exhaust energy to compress incoming air, allowing an engine to produce more power when properly engineered.</p>
+
+  <div class="turbo-grid">
+    <article class="engine-card">
+      <h3>SINGLE TURBO</h3>
+      <p>One turbocharger supplies compressed air to the engine.</p>
+    </article>
+    <article class="engine-card">
+      <h3>TWIN TURBO</h3>
+      <p>Two turbochargers work together or separately depending on the design.</p>
+    </article>
+    <article class="engine-card">
+      <h3>BITURBO</h3>
+      <p>A term commonly used for twin-turbocharged engine systems.</p>
+    </article>
+  </div>
+</section>
+
+<section class="dark section" id="mods">
+  <p class="tagline">04 / PERFORMANCE UPGRADES</p>
+  <h2>MODIFY YOUR MACHINE</h2>
+
+  <div class="engine-grid">
+    <article class="engine-card">
+      <h3>PERFORMANCE EXHAUST</h3>
+      <p>Can change exhaust tone and improve sound character. Choose road-legal systems.</p>
+    </article>
+    <article class="engine-card">
+      <h3>PERFORMANCE INTAKE</h3>
+      <p>Changes intake sound and can support an appropriately engineered setup.</p>
+    </article>
+    <article class="engine-card">
+      <h3>INTERCOOLER</h3>
+      <p>Helps reduce intake-air temperatures in turbocharged engines.</p>
+    </article>
+    <article class="engine-card">
+      <h3>ECU TUNING</h3>
+      <p>Professional engine calibration for compatible vehicles.</p>
+    </article>
+    <article class="engine-card">
+      <h3>SPORT SUSPENSION</h3>
+      <p>Can improve handling when properly matched to the vehicle.</p>
+    </article>
+    <article class="engine-card">
+      <h3>PERFORMANCE BRAKES</h3>
+      <p>Designed to provide suitable braking performance for demanding use.</p>
+    </article>
+  </div>
+
+  <p class="warning">
+    Always follow local noise and emissions laws. Use qualified professionals and never test performance on public roads.
+  </p>
+</section>
+
+<footer>
+  <h2>VELOCITY<span>.</span></h2>
+  <p>The ultimate performance car destination.</p>
+  <p>© 2026 VELOCITY PERFORMANCE</p>
+</footer>
+
+<dialog id="carDialog">
+  <button id="dialogClose">×</button>
+  <div id="dialogContent"></div>
+</dialog>
+
+<script src="script.js"></script>
+</body>
+</html>
